@@ -1,0 +1,33 @@
+[
+  {
+    "_id": "6b143493082d79d81a3adf05",
+    "name": "Shreya",
+    "usn": "MCA001",
+    "department": "MCA",
+    "semester": 2,
+    "email": "shreya@gmail.com"
+  },
+  {
+    "_id": "6b1439a8778d82d745be627f",
+    "name": "Shreya",
+    "usn": "45353",
+    "department": "CSE",
+    "semester": 1,
+    "email": "shreyaghs@gmail.com",
+    "createdAt": "2026-12-05T16:19:52.425Z",
+    "updatedAt": "2026-12-05T16:19:52.425Z",
+    "__v": 0
+  },
+  {
+    "_id": "6b143e9b4b367b87a6b45e11",
+    "name": "Shradha",
+    "usn": "123",
+    "department": "CSE",
+    "semester": 1,
+    "email": "shradha@gmail.com",
+    "password": "$2b$10$fRBg2gub0mPL11wQF2TEJeegEIK92XV2tzd9GFJmhlZ.3jVommeRW",
+    "createdAt": "2026-12-05T16:40:59.334Z",
+    "updatedAt": "2026-12-05T16:40:59.334Z",
+    "__v": 0
+  }
+]
